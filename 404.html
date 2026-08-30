@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Page Not Found (404) — Shubh Rental</title>
+<meta name="description" content="The page you're looking for doesn't exist. Head back to Shubh Rental's homepage to book a verified electrician in Mumbai.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.shubhrental.in/404.html">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<meta name="theme-color" content="#0a0a0b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Shubh Rental">
+<meta property="og:title" content="Page Not Found (404) — Shubh Rental">
+<meta property="og:description" content="The page you're looking for doesn't exist. Head back to Shubh Rental's homepage to book a verified electrician in Mumbai.">
+<meta property="og:url" content="https://www.shubhrental.in/404.html">
+<meta property="og:image" content="https://www.shubhrental.in/icons/icon-512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="analytics.js" defer></script>
+
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to main content</a>
+
+<div class="grid-backdrop" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo" aria-label="Shubh Rental home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="30" height="30">
+          <path d="M17.5 2 L7 18 H14.5 L13 30 L26 12 H18 Z" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="logo-text">Shubh<span class="logo-accent">Rental</span></span>
+    </a>
+    <nav class="main-nav">
+      <a href="index.html#services">Services</a>
+      <a href="blog.html">Blog</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a href="index.html#book" class="btn btn-primary">Book now</a>
+    </div>
+  </div>
+</header>
+
+
+<main id="main" tabindex="-1" class="section not-found-content">
+  <div class="not-found-inner">
+    <span class="not-found-code">404</span>
+    <h1>This page tripped the breaker</h1>
+    <p class="section-sub">We couldn't find the page you were looking for — it may have moved, or the link might be off. Let's get you back on track.</p>
+
+    <div class="not-found-actions">
+      <a href="index.html" class="btn btn-primary btn-lg">Back to homepage</a>
+      <a href="index.html#book" class="btn btn-ghost btn-lg">Book an electrician</a>
+    </div>
+
+    <div class="not-found-links">
+      <a href="blog.html">Read our blog</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="index.html#contact">Contact us</a>
+    </div>
+  </div>
+</main>
+
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="logo-text">Shubh<span class="logo-accent">Rental</span></span>
+      <p>A Shubham Enterprises marketplace for verified electrical services across Mumbai.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Marketplace</h4>
+      <a href="index.html#services">Services</a>
+      <a href="cctv-camera-installation.html">CCTV installation</a>
+      <a href="blog.html">Blog</a>
+      <a href="index.html#partner">Become a partner</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <a href="tel:+919140968645">91409 68645</a>
+      <span>Santacruz East, Mumbai 400055</span>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <a href="terms.html">Terms of Service</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+  </div>
+  <div class="footer-legal">© <span id="year"></span> Shubham Enterprises. All rights reserved.</div>
+</footer>
+
+<!-- ============ COOKIE CONSENT ============ -->
+<div class="cookie-consent" id="cookieConsent" hidden>
+  <p>We use minimal local storage — just to remember your language and preferences. No ad-tracking cookies. <a href="privacy.html">Learn more</a></p>
+  <div class="cookie-consent-actions">
+    <button type="button" class="btn btn-ghost btn-sm" id="cookieDeclineBtn">Decline</button>
+    <button type="button" class="btn btn-primary btn-sm" id="cookieAcceptBtn">Accept</button>
+  </div>
+</div>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+(function () {
+  var KEY = "shubhRentalCookieConsent";
+  var banner = document.getElementById("cookieConsent");
+  if (!banner) return;
+  if (!localStorage.getItem(KEY)) {
+    setTimeout(function () { banner.hidden = false; }, 600);
+  }
+  document.getElementById("cookieAcceptBtn").addEventListener("click", function () {
+    localStorage.setItem(KEY, "accepted");
+    banner.hidden = true;
+    if (window.shubhRentalLoadAnalytics) window.shubhRentalLoadAnalytics();
+  });
+  document.getElementById("cookieDeclineBtn").addEventListener("click", function () {
+    localStorage.setItem(KEY, "declined");
+    banner.hidden = true;
+  });
+})();
+</script>
+
+</body>
+</html>

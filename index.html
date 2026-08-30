@@ -1,0 +1,1323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shubh Rental — Certified Electricians, On Call | Shubham Enterprises</title>
+<meta name="description" content="Shubh Rental connects you with verified, background-checked electricians for wiring, short-circuit repair, and lighting installation. A Shubham Enterprises marketplace.">
+
+<!-- ---------- SEO basics ---------- -->
+<meta name="robots" content="index, follow">
+<meta name="keywords" content="electrician Mumbai, electrician near me, short circuit repair Mumbai, wiring service Santacruz, lighting installation Mumbai, Shubham Enterprises">
+<meta name="author" content="Shubham Enterprises">
+<link rel="canonical" href="https://www.shubhrental.in/index.html">
+
+<!-- Open Graph / social preview -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Shubh Rental">
+<meta property="og:title" content="Shubh Rental — Certified Electricians, On Call">
+<meta property="og:description" content="Verified, background-checked electricians for wiring, short-circuit repair, and lighting installation across Mumbai.">
+<meta property="og:url" content="https://www.shubhrental.in/index.html">
+<meta property="og:image" content="https://www.shubhrental.in/icons/icon-512.png">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Shubh Rental — Certified Electricians, On Call">
+<meta name="twitter:description" content="Verified, background-checked electricians for wiring, short-circuit repair, and lighting installation across Mumbai.">
+<meta name="twitter:image" content="https://www.shubhrental.in/icons/icon-512.png">
+
+<!-- Local business structured data, for rich results in Google Search -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Electrician",
+  "name": "Shubham Enterprises — Shubh Rental",
+  "image": "https://www.shubhrental.in/icons/icon-512.png",
+  "telephone": "+91-91409-68645",
+  "priceRange": "₹₹",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Vakola Datta Mandir Road, Ramji Dairy, Santacruz East",
+    "addressLocality": "Mumbai",
+    "postalCode": "400055",
+    "addressRegion": "MH",
+    "addressCountry": "IN"
+  },
+  "areaServed": ["Santacruz", "Kalina", "Kurla", "Bandra", "Vakola"],
+  "url": "https://www.shubhrental.in/index.html"
+}
+</script>
+
+<!-- ---------- PWA ---------- -->
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0a0a0b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Shubh Rental">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+
+<!-- Fonts: Space Grotesk (display), IBM Plex Sans (body), IBM Plex Mono (data/schematic) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a href="#top" class="skip-link">Skip to main content</a>
+
+<!-- ============ CIRCUIT NOISE / BACKDROP (decorative, aria-hidden) ============ -->
+<div class="grid-backdrop" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#top" class="logo" aria-label="Shubh Rental home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="30" height="30">
+          <path d="M17.5 2 L7 18 H14.5 L13 30 L26 12 H18 Z" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="logo-text">Shubh<span class="logo-accent">Rental</span></span>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Primary">
+      <a href="#services" data-i18n="nav.services">Services</a>
+      <a href="#how-it-works" data-i18n="nav.how">How it works</a>
+      <a href="blog.html" data-i18n="nav.blog">Blog</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      <a href="#partner" data-i18n="nav.partner">Become a partner</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="city-switcher" id="citySwitcher">
+        <button type="button" class="city-switcher-btn" id="citySwitcherBtn" aria-haspopup="listbox" aria-expanded="false">
+          <span aria-hidden="true">📍</span> <span id="citySwitcherLabel">Mumbai</span> <span class="city-switcher-caret" aria-hidden="true">▾</span>
+        </button>
+        <ul class="city-switcher-menu" id="citySwitcherMenu" role="listbox" hidden>
+          <li><button type="button" class="city-option is-active" data-city="mumbai" role="option" aria-selected="true">Mumbai</button></li>
+          <li><button type="button" class="city-option" data-city="pune" role="option" aria-selected="false">Pune <span class="city-soon">Coming soon</span></button></li>
+          <li><button type="button" class="city-option" data-city="thane" role="option" aria-selected="false">Thane <span class="city-soon">Coming soon</span></button></li>
+        </ul>
+      </div>
+      <div class="lang-toggle" id="langToggle" role="group" aria-label="Choose language">
+        <button type="button" class="lang-btn is-active" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="hi">हि</button>
+        <button type="button" class="lang-btn" data-lang="mr">मर</button>
+      </div>
+      <button class="btn btn-ghost" id="customerLoginBtn" type="button" data-i18n="nav.myAccount">My account</button>
+      <button class="btn btn-ghost" id="vendorLoginBtn" type="button" data-i18n="nav.vendorLogin">Vendor login</button>
+      <a href="#book" class="btn btn-primary" data-i18n="nav.bookNow">Book now</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ EMERGENCY SOS (floating) ============ -->
+<button class="sos-fab" id="sosFab" type="button" aria-label="Emergency electrical help">
+  <span class="sos-fab-pulse" aria-hidden="true"></span>
+  <span class="sos-fab-icon" aria-hidden="true">⚡</span>
+  <span class="sos-fab-label" data-i18n="sos.fab">SOS</span>
+</button>
+
+<main id="top" tabindex="-1">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="book">
+    <div class="hero-circuit" aria-hidden="true">
+      <svg viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid slice" id="circuitSvg">
+        <path class="wire" d="M0,120 H220 Q240,120 240,140 V260 Q240,280 260,280 H460" />
+        <path class="wire" d="M1000,80 H760 Q740,80 740,100 V210 Q740,230 720,230 H540" />
+        <path class="wire" d="M0,520 H180 Q200,520 200,500 V440 Q200,420 220,420 H460" />
+        <path class="wire" d="M1000,560 H800 Q780,560 780,540 V460 Q780,440 760,440 H560" />
+        <path class="wire" d="M500,700 V560 Q500,540 520,540 H520" />
+        <path class="wire wire-dashed" d="M0,120 H220 Q240,120 240,140 V260 Q240,280 260,280 H460" />
+        <path class="wire wire-dashed" d="M1000,80 H760 Q740,80 740,100 V210 Q740,230 720,230 H540" />
+        <path class="wire wire-dashed" d="M0,520 H180 Q200,520 200,500 V440 Q200,420 220,420 H460" />
+        <path class="wire wire-dashed" d="M1000,560 H800 Q780,560 780,540 V460 Q780,440 760,440 H560" />
+        <circle class="node" cx="240" cy="140" r="4"/>
+        <circle class="node" cx="740" cy="100" r="4"/>
+        <circle class="node" cx="200" cy="500" r="4"/>
+        <circle class="node" cx="780" cy="540" r="4"/>
+        <g class="socket" transform="translate(500,350)">
+          <circle r="46" class="socket-ring"/>
+          <circle r="46" class="socket-pulse"/>
+          <path d="M-14,-6 V6 M14,-6 V6 M0,-14 a14,14 0 0 1 0,28" class="socket-glyph"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="hero-content">
+      <p class="eyebrow" data-i18n="hero.eyebrow">Mumbai's on-call electrician network</p>
+      <h1 class="hero-title" data-i18n-html="hero.title">Power problems don't <span class="text-accent">wait</span>.<br>Neither do we.</h1>
+      <p class="hero-sub" data-i18n="hero.sub">Shubh Rental matches you with a verified electrician near Santacruz East in minutes — wiring, short-circuit repair, lighting, and every job in between. Every partner is background-checked before they get a badge.</p>
+
+      <form class="hero-form" id="heroBookingForm">
+        <div class="field">
+          <label for="heroService" data-i18n="hero.form.serviceLabel">Service needed</label>
+          <select id="heroService" required>
+            <option value="" disabled selected data-i18n="hero.form.serviceChoose">Choose a service</option>
+            <option value="wiring">Wiring &amp; rewiring</option>
+            <option value="short-circuit">Short circuit repair</option>
+            <option value="lighting">Lighting installation</option>
+            <option value="appliance">Appliance &amp; switchboard</option>
+            <option value="inspection">Safety inspection</option>
+            <option value="cctv">CCTV camera installation</option>
+            <option value="inverter-ups">Inverter &amp; UPS installation</option>
+            <option value="fan">Fan installation &amp; repair</option>
+            <option value="home-automation">Home automation &amp; smart switches</option>
+            <option value="earthing">Earthing &amp; grounding</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="heroPhone" data-i18n="hero.form.phoneLabel">Phone number</label>
+          <input type="tel" id="heroPhone" placeholder="98765 43210" required pattern="[0-9\s]{10,13}">
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg" data-i18n="hero.form.submit">Get an electrician</button>
+      </form>
+
+      <!-- Date & time slot picker (native calendar input, no external library needed) -->
+      <div class="slot-picker">
+        <div class="field">
+          <label for="heroDate" data-i18n="hero.form.dateLabel">Pick a date</label>
+          <input type="date" id="heroDate" required>
+        </div>
+        <div class="field">
+          <label for="heroTimeSlot" data-i18n="hero.form.timeLabel">Preferred time</label>
+          <select id="heroTimeSlot" required>
+            <option value="asap" data-i18n="hero.form.slot.asap">As soon as possible</option>
+            <option value="morning" data-i18n="hero.form.slot.morning">Morning (9am – 12pm)</option>
+            <option value="afternoon" data-i18n="hero.form.slot.afternoon">Afternoon (12pm – 4pm)</option>
+            <option value="evening" data-i18n="hero.form.slot.evening">Evening (6pm – 9pm)</option>
+          </select>
+        </div>
+        <label class="whatsapp-check">
+          <input type="checkbox" id="heroWhatsapp" checked>
+          <span data-i18n="hero.form.whatsapp">Send booking updates via WhatsApp/SMS</span>
+        </label>
+      </div>
+
+      <!-- Promo code -->
+      <div class="promo-row">
+        <input type="text" id="promoCode" placeholder="Promo code (optional)" data-i18n-placeholder="hero.form.promoPlaceholder">
+        <button type="button" class="btn btn-ghost btn-sm" id="applyPromoBtn" data-i18n="hero.form.promoApply">Apply</button>
+      </div>
+      <p class="form-status" id="promoStatus" role="status" aria-live="polite"></p>
+
+      <!-- Photo/video attachment — optional, helps the electrician see the fault before arriving -->
+      <div class="upload-attach" id="heroUploadAttach">
+        <label for="heroMedia" class="upload-dropzone">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 16V4M12 4L7 9M12 4l5 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
+          <span data-i18n="hero.form.upload">Add a photo or short video of the issue <span class="upload-optional" data-i18n="hero.form.uploadOptional">(optional, helps us quote faster)</span></span>
+          <input type="file" id="heroMedia" accept="image/*,video/*" multiple hidden>
+        </label>
+        <div class="upload-preview-grid" id="heroUploadPreview"></div>
+      </div>
+
+      <!-- Live order tracker — appears once a booking is submitted -->
+      <div class="order-tracker" id="orderTracker" hidden>
+        <div class="tracker-head">
+          <span data-i18n="hero.tracker.tracking">Tracking your request</span>
+          <span class="tracker-id" id="trackerId"></span>
+        </div>
+        <ol class="tracker-steps" id="trackerSteps">
+          <li class="tracker-step" data-step="assigned"><span class="tracker-dot"></span>Assigned</li>
+          <li class="tracker-step" data-step="on-the-way"><span class="tracker-dot"></span>On the way</li>
+          <li class="tracker-step" data-step="in-progress"><span class="tracker-dot"></span>In progress</li>
+          <li class="tracker-step" data-step="done"><span class="tracker-dot"></span>Done</li>
+        </ol>
+        <p class="tracker-note" id="trackerNote">Matching you with the nearest verified partner…</p>
+        <p class="tracker-confirm" id="trackerConfirm" hidden>✓ Confirmation sent via WhatsApp/SMS</p>
+
+        <!-- Real-time vendor location — animates while status is "On the way" -->
+        <div class="live-map" id="liveMap" hidden>
+          <svg viewBox="0 0 300 110" aria-hidden="true">
+            <path class="live-map-road" d="M20,90 C80,20 220,20 280,90" fill="none" stroke-width="3" stroke-linecap="round"/>
+            <path class="live-map-road-progress" id="liveMapProgress" d="M20,90 C80,20 220,20 280,90" fill="none" stroke-width="3" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/>
+            <g class="live-map-home" transform="translate(280,90)">
+              <circle r="7"/>
+              <text x="0" y="-13" text-anchor="middle">🏠</text>
+            </g>
+            <g class="live-map-vendor" id="liveMapVendor" transform="translate(20,90)">
+              <circle r="8"/>
+              <text x="0" y="-15" text-anchor="middle">⚡</text>
+            </g>
+          </svg>
+          <span class="live-map-eta" id="liveMapEta" data-i18n="hero.tracker.eta">Live location — vendor en route</span>
+        </div>
+
+        <!-- Payment — appears once the job is marked Done -->
+        <div class="payment-block" id="paymentBlock" hidden>
+          <div class="payment-amount">
+            <span data-i18n="hero.payment.due">Amount due</span>
+            <strong id="paymentAmount">₹1,400</strong>
+          </div>
+          <div class="payment-actions">
+            <button type="button" class="btn btn-primary" id="payNowBtn" data-i18n="hero.payment.payNow">Pay now — UPI / Razorpay</button>
+            <button type="button" class="btn btn-ghost" id="payLaterBtn" data-i18n="hero.payment.payLater">Pay after job (cash/UPI in person)</button>
+          </div>
+          <p class="form-status" id="paymentStatus" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="hero-trust">
+        <div class="trust-stat">
+          <span class="stat-num" data-count="240">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Verified electricians</span>
+        </div>
+        <div class="trust-divider" aria-hidden="true"></div>
+        <div class="trust-stat">
+          <span class="stat-num" data-count="35">0</span><span class="stat-suffix">min avg.</span>
+          <span class="stat-label">Response time</span>
+        </div>
+        <div class="trust-divider" aria-hidden="true"></div>
+        <div class="trust-stat">
+          <span class="stat-num" data-count="98">0</span><span class="stat-suffix">%</span>
+          <span class="stat-label">Jobs closed same-day</span>
+        </div>
+      </div>
+
+      <div class="guarantee-badge">
+        <span class="guarantee-icon" aria-hidden="true">🛡️</span>
+        <span data-i18n="hero.guarantee">30-day service guarantee — free re-visit if the same issue recurs</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section" id="services">
+    <div class="section-head">
+      <p class="eyebrow" data-i18n="services.eyebrow">What we dispatch</p>
+      <h2 data-i18n="services.title">Every job, one call</h2>
+      <p class="section-sub" data-i18n="services.sub">Flat-rate visits, itemised quotes before any work starts, and a partner who's done the job before — not a generalist figuring it out on your wall.</p>
+    </div>
+
+    <div class="service-grid">
+
+      <article class="service-card">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40"><path d="M4 12 Q12 4 20 12 T36 12" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 20 Q12 12 20 20 T36 20" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 28 Q12 20 20 28 T36 28" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+        <h3>Wiring &amp; rewiring</h3>
+        <p>Full-home rewiring, conduit runs, and panel upgrades brought up to current safety code.</p>
+        <span class="service-tag">From ₹899 / visit</span>
+      </article>
+
+      <article class="service-card service-card-flagged">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40"><path d="M22 3 L10 22 H18 L16 37 L31 16 H21 Z" fill="currentColor"/></svg>
+        </div>
+        <h3>Short circuit repair</h3>
+        <p>Same-day fault tracing and repair. If breakers keep tripping, this is the call to make first.</p>
+        <span class="service-tag service-tag-urgent">Priority dispatch</span>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40"><circle cx="20" cy="16" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14 30 H26 M16 34 H24" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+        <h3>Lighting installation</h3>
+        <p>Chandeliers, false-ceiling spots, outdoor and garden lighting — fixed, wired, and switch-tested.</p>
+        <span class="service-tag">From ₹499 / point</span>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40"><rect x="8" y="6" width="24" height="28" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14 14 H26 M14 20 H26 M14 26 H20" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+        <h3>Switchboard &amp; MCB</h3>
+        <p>Switchboard replacement, MCB/RCCB installation, and load-balancing for new appliances.</p>
+        <span class="service-tag">From ₹699 / board</span>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40"><path d="M20 4 V14 M20 26 V36 M4 20 H14 M26 20 H36" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="20" r="6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+        <h3>Appliance wiring</h3>
+        <p>Geysers, ACs, chimneys and induction points wired to spec with dedicated circuits.</p>
+        <span class="service-tag">From ₹599 / unit</span>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40"><path d="M20 4 L34 12 V28 L20 36 L6 28 V12 Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 14 V22 M20 26 V26.5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Safety inspection</h3>
+        <p>A full-property audit with a written report — earthing, load capacity, and fire risk points.</p>
+        <span class="service-tag">From ₹399</span>
+      </article>
+
+      <article class="service-card service-card-flagged">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40"><rect x="6" y="14" width="20" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="16" cy="21" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M26 19 L35 14 V28 L26 23" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>CCTV camera installation</h3>
+        <p>Dome, bullet, PTZ, and wireless cameras — DVR/NVR setup and mobile app configuration included.</p>
+        <span class="service-tag service-tag-urgent">From ₹2,499 · <a href="cctv-camera-installation.html" class="service-tag-link">See packages</a></span>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40"><rect x="10" y="4" width="20" height="32" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M17 12 L14 20 H19 L16 28" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+        </div>
+        <h3>Inverter &amp; UPS installation</h3>
+        <p>Inverter, battery, and UPS setup with automatic changeover wiring — sized to your home's load.</p>
+        <span class="service-tag">From ₹799 / unit</span>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="3" fill="currentColor"/><path d="M20 20 L20 6 Q26 6 26 12 Q26 18 20 20" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20 L32 22 Q32 28 26 28 Q20 28 20 20" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20 L10 26 Q7 21 10 16 Q13 13 20 20" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+        <h3>Fan installation &amp; repair</h3>
+        <p>Ceiling, wall, and exhaust fan mounting, wiring, and repair — balanced and vibration-tested.</p>
+        <span class="service-tag">From ₹299 / fan</span>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40"><rect x="12" y="10" width="16" height="20" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="20" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M20 4 V8 M20 32 V36 M6 20 H10 M30 20 H34" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Home automation &amp; smart switches</h3>
+        <p>Wi-Fi smart switches, app-controlled lighting, and voice-assistant-ready wiring for modern homes.</p>
+        <span class="service-tag">From ₹1,299 / point</span>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40"><path d="M20 4 V24" stroke="currentColor" stroke-width="2"/><path d="M10 30 H30 M13 34 H27 M16 38 H24" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="20" cy="24" r="3" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+        <h3>Earthing &amp; grounding</h3>
+        <p>Proper earthing installation and testing — critical for appliance safety and to stop stray shocks.</p>
+        <span class="service-tag">From ₹899 / point</span>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section class="section section-alt" id="how-it-works">
+    <div class="section-head">
+      <p class="eyebrow" data-i18n="how.eyebrow">The process</p>
+      <h2 data-i18n="how.title">From call to closed circuit</h2>
+    </div>
+
+    <ol class="steps">
+      <li class="step">
+        <span class="step-index">01</span>
+        <h3>Describe the fault</h3>
+        <p>Tell us the service and share your Mumbai location — Santacruz East and nearby areas get fastest coverage.</p>
+      </li>
+      <li class="step">
+        <span class="step-index">02</span>
+        <h3>Get matched &amp; quoted</h3>
+        <p>We assign the nearest verified partner and send a flat quote before anyone steps into your home.</p>
+      </li>
+      <li class="step">
+        <span class="step-index">03</span>
+        <h3>Job done, verified</h3>
+        <p>Work is completed, tested live, and closed out in the app with photos and a digital invoice.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============ REVIEWS ============ -->
+  <section class="section" id="reviews">
+    <div class="section-head">
+      <p class="eyebrow" data-i18n="reviews.eyebrow">Customer ratings</p>
+      <h2 data-i18n="reviews.title">What Mumbai households say</h2>
+      <div class="rating-summary">
+        <span class="rating-big">4.8</span>
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <span class="rating-count">based on 1,240 completed jobs</span>
+      </div>
+    </div>
+
+    <div class="review-grid">
+      <article class="review-card">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <p>&ldquo;Breaker kept tripping at 11pm — partner was at our Kalina flat in 25 minutes and traced it to a geyser fault.&rdquo;</p>
+        <span class="review-author">Anjali M. <span class="review-area">· Kalina</span></span>
+      </article>
+      <article class="review-card">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <p>&ldquo;Full flat rewiring done in two days, exactly the quote they gave upfront. No hidden charges at the end.&rdquo;</p>
+        <span class="review-author">Rohit S. <span class="review-area">· Santacruz</span></span>
+      </article>
+      <article class="review-card">
+        <span class="stars" aria-hidden="true">★★★★☆</span>
+        <p>&ldquo;Got our false-ceiling lighting installed neatly, though the electrician arrived a bit later than the slot.&rdquo;</p>
+        <span class="review-author">Priya D. <span class="review-area">· Kurla</span></span>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ VENDOR PROFILES (public-facing) ============ -->
+  <section class="section section-alt" id="meet-electricians">
+    <div class="section-head">
+      <p class="eyebrow">Verified partners</p>
+      <h2>Meet a few of our electricians</h2>
+      <p class="section-sub">Every partner is background-checked and ID-verified before they're allowed to take a job.</p>
+    </div>
+
+    <div class="vendor-profile-grid">
+      <article class="vendor-profile-card">
+        <div class="vendor-avatar" style="--avatar-hue:42">RP</div>
+        <h3>Ramesh Patil</h3>
+        <div class="vendor-rating"><span class="stars" aria-hidden="true">★★★★★</span><span>4.9 · 340 jobs</span></div>
+        <div class="vendor-badges">
+          <span class="skill-badge">Short circuit</span>
+          <span class="skill-badge">Switchboard</span>
+        </div>
+        <span class="vendor-area">Kalina, Mumbai · 9 yrs experience</span>
+      </article>
+
+      <article class="vendor-profile-card">
+        <div class="vendor-avatar" style="--avatar-hue:20">FS</div>
+        <h3>Faisal Shaikh</h3>
+        <div class="vendor-rating"><span class="stars" aria-hidden="true">★★★★★</span><span>4.8 · 265 jobs</span></div>
+        <div class="vendor-badges">
+          <span class="skill-badge">Wiring</span>
+          <span class="skill-badge">Rewiring</span>
+        </div>
+        <span class="vendor-area">Kurla, Mumbai · 7 yrs experience</span>
+      </article>
+
+      <article class="vendor-profile-card">
+        <div class="vendor-avatar" style="--avatar-hue:200">VN</div>
+        <h3>Vikram Nair</h3>
+        <div class="vendor-rating"><span class="stars" aria-hidden="true">★★★★☆</span><span>4.7 · 198 jobs</span></div>
+        <div class="vendor-badges">
+          <span class="skill-badge">Lighting</span>
+          <span class="skill-badge">Appliances</span>
+        </div>
+        <span class="vendor-area">Santacruz, Mumbai · 5 yrs experience</span>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ REFER & EARN ============ -->
+  <section class="section section-alt" id="refer">
+    <div class="refer-card card">
+      <div class="refer-copy">
+        <p class="eyebrow" data-i18n="refer.eyebrow">Refer &amp; earn</p>
+        <h2 data-i18n="refer.title">Refer a friend, you both save ₹100</h2>
+        <p class="section-sub" data-i18n="refer.sub">Share your code — when your friend books their first job, you both get ₹100 off. No limit on how many friends you refer.</p>
+
+        <div class="loyalty-note">
+          <span class="loyalty-icon" aria-hidden="true">🎁</span>
+          <span data-i18n="refer.loyalty">Loyalty bonus: every 5th completed booking includes a free safety inspection.</span>
+        </div>
+      </div>
+
+      <div class="refer-panel">
+        <div class="refer-code-row" id="referCodeRow" hidden>
+          <span class="refer-code" id="referCode">Log in to see your code</span>
+          <button type="button" class="btn-mini" id="copyReferBtn">Copy</button>
+        </div>
+        <div class="refer-share-row" id="referShareRow" hidden>
+          <a class="btn btn-primary btn-sm" id="referWhatsappBtn" target="_blank" rel="noopener">Share on WhatsApp</a>
+        </div>
+        <button type="button" class="btn btn-ghost btn-sm btn-block" id="referLoginPrompt" data-i18n="refer.loginPrompt">Log in to get your referral code</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VENDOR / PARTNER SECTION ============ -->
+  <section class="section" id="partner">
+    <div class="partner-layout">
+      <div class="partner-copy">
+        <p class="eyebrow">For electricians</p>
+        <h2>Bring your own tools. We bring the jobs.</h2>
+        <p class="section-sub">Shubh Rental partners get a steady lead flow, transparent commission, and payouts they can actually track — not a black box.</p>
+
+        <ul class="partner-perks">
+          <li><span class="perk-mark">⚡</span> Weekly payouts, tracked to the rupee in your dashboard</li>
+          <li><span class="perk-mark">⚡</span> Jobs matched to your service area and skill tags</li>
+          <li><span class="perk-mark">⚡</span> Fixed, published commission — no surprise deductions</li>
+        </ul>
+
+        <div class="partner-badge">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span><strong>18 partners</strong> currently online in your area</span>
+        </div>
+      </div>
+
+      <form class="card form-card" id="vendorRegisterForm">
+        <h3>Join as a partner</h3>
+        <p class="form-hint">Applications are reviewed by our admin team within 48 hours.</p>
+
+        <div class="field">
+          <label for="vFullName">Full name</label>
+          <input type="text" id="vFullName" required autocomplete="name">
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="vPhone">Phone number</label>
+            <input type="tel" id="vPhone" required pattern="[0-9\s]{10,13}" placeholder="98765 43210">
+          </div>
+          <div class="field">
+            <label for="vExperience">Years of experience</label>
+            <input type="number" id="vExperience" min="0" max="50" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="vSkill">Primary skill</label>
+          <select id="vSkill" required>
+            <option value="" disabled selected>Select a specialty</option>
+            <option>Wiring &amp; rewiring</option>
+            <option>Short circuit repair</option>
+            <option>Lighting installation</option>
+            <option>Switchboard &amp; MCB</option>
+            <option>Appliance wiring</option>
+            <option>CCTV camera installation</option>
+            <option>Inverter &amp; UPS installation</option>
+            <option>Fan installation &amp; repair</option>
+            <option>Home automation &amp; smart switches</option>
+            <option>Earthing &amp; grounding</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="vArea">Service area in Mumbai</label>
+          <input type="text" id="vArea" required placeholder="e.g. Santacruz, Kalina, Kurla">
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label>Aadhaar / ID proof</label>
+            <label for="vIdProof" class="upload-dropzone upload-dropzone-compact">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 16V4M12 4L7 9M12 4l5 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
+              <span>Upload ID</span>
+              <input type="file" id="vIdProof" accept="image/*,.pdf" hidden>
+            </label>
+            <div class="upload-preview-grid" id="vIdProofPreview"></div>
+          </div>
+          <div class="field">
+            <label>Electrician certificate</label>
+            <label for="vCertificate" class="upload-dropzone upload-dropzone-compact">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 16V4M12 4L7 9M12 4l5 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
+              <span>Upload certificate</span>
+              <input type="file" id="vCertificate" accept="image/*,.pdf" hidden>
+            </label>
+            <div class="upload-preview-grid" id="vCertificatePreview"></div>
+          </div>
+        </div>
+        <p class="form-hint form-hint-tight">ID proof is required for verification; the certificate is optional but speeds up approval.</p>
+
+        <button type="submit" class="btn btn-primary btn-block">Submit application</button>
+        <p class="form-status" id="vendorFormStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ ADMIN PANEL CONCEPT ============ -->
+  <section class="section section-alt" id="admin-concept">
+    <div class="section-head admin-section-head">
+      <div>
+        <p class="eyebrow">Behind the marketplace</p>
+        <h2>Admin control, at a glance</h2>
+        <p class="section-sub">A single console for the Shubham Enterprises team to approve partners, manage pricing, and handle complaints — shown here as a concept preview.</p>
+      </div>
+      <div class="admin-export-actions">
+        <button class="btn btn-ghost btn-sm" id="exportCsvBtn" type="button">Export CSV</button>
+        <button class="btn btn-ghost btn-sm" id="exportPdfBtn" type="button">Export PDF</button>
+      </div>
+    </div>
+
+    <div class="admin-analytics">
+      <div class="admin-stat-card">
+        <span class="dash-stat-label">This month's revenue</span>
+        <span class="dash-stat-value">₹8,42,300</span>
+        <span class="dash-stat-note">↑ 12% vs last month</span>
+      </div>
+      <div class="admin-stat-card">
+        <span class="dash-stat-label">Active vendors</span>
+        <span class="dash-stat-value">214</span>
+        <span class="dash-stat-note">26 pending approval</span>
+      </div>
+      <div class="admin-stat-card">
+        <span class="dash-stat-label">Bookings this week</span>
+        <span class="dash-stat-value">356</span>
+        <span class="dash-stat-note">98% closed same-day</span>
+      </div>
+      <div class="admin-stat-card">
+        <span class="dash-stat-label">Open disputes</span>
+        <span class="dash-stat-value dash-stat-pending" id="openDisputeCount">2</span>
+        <span class="dash-stat-note">Avg. resolution: 1.4 days</span>
+      </div>
+    </div>
+
+    <div class="card admin-trend-card">
+      <h3>Bookings trend, last 7 days</h3>
+      <div class="bar-chart" id="bookingsChart"><!-- populated by script.js --></div>
+    </div>
+
+    <div class="card admin-trend-card">
+      <h3>Coverage alerts <span class="admin-tab-badge" id="coverageAlertBadge" hidden></span></h3>
+      <p class="form-hint">Areas with fewer than <strong id="coverageThresholdLabel">5</strong> partners currently online are flagged automatically.</p>
+      <div class="coverage-list" id="coverageList"><!-- populated by script.js --></div>
+    </div>
+
+    <div class="admin-mock card">
+      <div class="admin-mock-tabs" id="adminMockTabs">
+        <button type="button" class="admin-tab admin-tab-active" data-panel="approvals">Vendor approvals</button>
+        <button type="button" class="admin-tab" data-panel="pricing">Pricing &amp; areas</button>
+        <button type="button" class="admin-tab" data-panel="disputes">Disputes<span class="admin-tab-badge" id="disputeTabBadge">2</span></button>
+        <button type="button" class="admin-tab" data-panel="broadcast">Broadcast</button>
+      </div>
+
+      <!-- PANEL: Vendor approvals -->
+      <div class="admin-panel is-active" data-panel="approvals">
+        <table class="admin-table">
+          <thead>
+            <tr><th>Applicant</th><th>Specialty</th><th>Area</th><th>Status</th><th></th></tr>
+          </thead>
+          <tbody id="adminTableBody">
+            <tr>
+              <td>Ramesh Patil</td><td>Short circuit repair</td><td>Kalina</td>
+              <td><span class="badge badge-pending">Pending</span></td>
+              <td class="admin-actions"><button class="btn-mini btn-approve" type="button">Approve</button><button class="btn-mini btn-reject" type="button">Reject</button></td>
+            </tr>
+            <tr>
+              <td>Faisal Shaikh</td><td>Wiring &amp; rewiring</td><td>Kurla</td>
+              <td><span class="badge badge-approved">Approved</span></td>
+              <td class="admin-actions"><button class="btn-mini" type="button" disabled>—</button></td>
+            </tr>
+            <tr>
+              <td>Vikram Nair</td><td>Lighting installation</td><td>Santacruz</td>
+              <td><span class="badge badge-pending">Pending</span></td>
+              <td class="admin-actions"><button class="btn-mini btn-approve" type="button">Approve</button><button class="btn-mini btn-reject" type="button">Reject</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- PANEL: Pricing & service areas -->
+      <div class="admin-panel" data-panel="pricing">
+        <div class="commission-strip">
+          <label for="commissionRange">Platform commission per job</label>
+          <input type="range" id="commissionRange" min="5" max="25" value="15">
+          <span class="commission-value" id="commissionValue">15%</span>
+        </div>
+
+        <table class="admin-table" id="pricingTable">
+          <thead>
+            <tr><th>Service area</th><th>Wiring</th><th>Short circuit</th><th>Lighting</th><th>CCTV (per cam)</th><th></th></tr>
+          </thead>
+          <tbody>
+            <tr data-area="Santacruz">
+              <td>Santacruz</td>
+              <td><input type="number" class="rate-input" value="899" data-service="wiring"></td>
+              <td><input type="number" class="rate-input" value="1200" data-service="short-circuit"></td>
+              <td><input type="number" class="rate-input" value="499" data-service="lighting"></td>
+              <td><input type="number" class="rate-input" value="899" data-service="cctv"></td>
+              <td><button class="btn-mini btn-save-rate" type="button">Save</button></td>
+            </tr>
+            <tr data-area="Kalina">
+              <td>Kalina</td>
+              <td><input type="number" class="rate-input" value="899" data-service="wiring"></td>
+              <td><input type="number" class="rate-input" value="1200" data-service="short-circuit"></td>
+              <td><input type="number" class="rate-input" value="499" data-service="lighting"></td>
+              <td><input type="number" class="rate-input" value="899" data-service="cctv"></td>
+              <td><button class="btn-mini btn-save-rate" type="button">Save</button></td>
+            </tr>
+            <tr data-area="Kurla">
+              <td>Kurla</td>
+              <td><input type="number" class="rate-input" value="949" data-service="wiring"></td>
+              <td><input type="number" class="rate-input" value="1250" data-service="short-circuit"></td>
+              <td><input type="number" class="rate-input" value="529" data-service="lighting"></td>
+              <td><input type="number" class="rate-input" value="949" data-service="cctv"></td>
+              <td><button class="btn-mini btn-save-rate" type="button">Save</button></td>
+            </tr>
+            <tr data-area="Bandra">
+              <td>Bandra</td>
+              <td><input type="number" class="rate-input" value="999" data-service="wiring"></td>
+              <td><input type="number" class="rate-input" value="1300" data-service="short-circuit"></td>
+              <td><input type="number" class="rate-input" value="549" data-service="lighting"></td>
+              <td><input type="number" class="rate-input" value="999" data-service="cctv"></td>
+              <td><button class="btn-mini btn-save-rate" type="button">Save</button></td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="form-status" id="pricingSaveStatus" role="status" aria-live="polite"></p>
+      </div>
+
+      <!-- PANEL: Disputes / complaints -->
+      <div class="admin-panel" data-panel="disputes">
+        <table class="admin-table">
+          <thead>
+            <tr><th>ID</th><th>Customer</th><th>Vendor</th><th>Issue</th><th>Status</th><th></th></tr>
+          </thead>
+          <tbody id="disputeTableBody">
+            <tr data-id="D-104">
+              <td>D-104</td><td>Sana K.</td><td>Vikram Nair</td><td>Lighting point not working after install</td>
+              <td><span class="badge badge-pending">Open</span></td>
+              <td class="admin-actions"><button class="btn-mini btn-approve" type="button" data-action="resolve">Resolve</button></td>
+            </tr>
+            <tr data-id="D-101">
+              <td>D-101</td><td>Imran V.</td><td>Ramesh Patil</td><td>Overcharged vs. quoted amount</td>
+              <td><span class="badge badge-pending">Open</span></td>
+              <td class="admin-actions"><button class="btn-mini btn-approve" type="button" data-action="resolve">Resolve</button></td>
+            </tr>
+            <tr data-id="D-098">
+              <td>D-098</td><td>Deepa R.</td><td>Faisal Shaikh</td><td>Late arrival, 40 min past slot</td>
+              <td><span class="badge badge-approved">Resolved</span></td>
+              <td class="admin-actions"><button class="btn-mini" type="button" disabled>—</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- PANEL: Broadcast notification to vendors -->
+      <div class="admin-panel" data-panel="broadcast">
+        <form class="broadcast-form" id="broadcastForm">
+          <div class="field-row">
+            <div class="field">
+              <label for="broadcastArea">Send to</label>
+              <select id="broadcastArea">
+                <option value="all">All partners</option>
+                <option value="Santacruz">Santacruz partners only</option>
+                <option value="Kalina">Kalina partners only</option>
+                <option value="Kurla">Kurla partners only</option>
+                <option value="Bandra">Bandra partners only</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="broadcastMessage">Message</label>
+            <textarea id="broadcastMessage" rows="3" placeholder="e.g. High demand in Kalina today — extra ₹200 surge bonus per job until 9pm."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send broadcast</button>
+          <p class="form-status" id="broadcastStatus" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="broadcast-log" id="broadcastLog">
+          <h4>Recent broadcasts</h4>
+          <div class="broadcast-log-item">
+            <span class="broadcast-log-audience">All partners</span>
+            <span class="broadcast-log-text">Weekly payout will be processed a day early this Friday for Independence Day.</span>
+            <span class="broadcast-log-time">2 days ago</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section section-alt" id="faq">
+    <div class="section-head">
+      <p class="eyebrow" data-i18n="faq.eyebrow">Questions</p>
+      <h2 data-i18n="faq.title">Before you book</h2>
+    </div>
+
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary data-i18n="faq.q1">How fast can someone reach me?</summary>
+        <p data-i18n="faq.a1">For urgent issues like short circuits, our average response time is 35 minutes in Santacruz East and nearby areas. Scheduled bookings arrive within your chosen time slot.</p>
+      </details>
+      <details class="faq-item">
+        <summary data-i18n="faq.q2">Are the electricians background-checked?</summary>
+        <p data-i18n="faq.a2">Yes. Every partner submits ID proof and, where available, a trade certificate before approval — our admin team reviews each application before they can take jobs.</p>
+      </details>
+      <details class="faq-item">
+        <summary data-i18n="faq.q3">How do I pay?</summary>
+        <p data-i18n="faq.a3">You can pay online via UPI or card once the job is marked done, or pay the electrician directly in cash or UPI after the work is complete — whichever you prefer.</p>
+      </details>
+      <details class="faq-item">
+        <summary data-i18n="faq.q4">What if I'm not happy with the work?</summary>
+        <p data-i18n="faq.a4">Reach out through the app or call us directly — our admin team reviews every complaint and works with the partner to resolve it, usually within a day or two.</p>
+      </details>
+      <details class="faq-item">
+        <summary data-i18n="faq.q5">Do you cover areas outside Santacruz East?</summary>
+        <p data-i18n="faq.a5">Yes — we currently dispatch across Santacruz, Kalina, Kurla, Bandra, and Vakola, with more areas being added as new partners join.</p>
+      </details>
+      <details class="faq-item">
+        <summary data-i18n="faq.q6">Do you install CCTV cameras, or only electrical work?</summary>
+        <p data-i18n="faq.a6">Both — Shubh Rental partners also handle CCTV camera installation, from a single wireless camera to an 8-camera setup with mobile app access. <a href="cctv-camera-installation.html">See CCTV packages and pricing</a>.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section" id="contact">
+    <div class="contact-layout">
+      <div>
+        <p class="eyebrow">Reach us</p>
+        <h2>Talk to Shubham Enterprises</h2>
+        <p class="section-sub">Call directly for urgent faults, or use the booking form above for scheduled work.</p>
+
+        <div class="contact-cards">
+          <a class="contact-card" href="tel:+919140968645">
+            <span class="contact-label">Call</span>
+            <span class="contact-value">91409 68645</span>
+          </a>
+          <div class="contact-card">
+            <span class="contact-label">Visit</span>
+            <span class="contact-value contact-address">Santacruz East, Vakola Datta Mandir Road, Ramji Dairy, Mumbai 400055</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card map-card">
+        <iframe
+          class="map-embed"
+          title="Shubham Enterprises location — Santacruz East, Mumbai"
+          src="https://www.google.com/maps?q=Vakola+Datta+Mandir+Road,+Santacruz+East,+Mumbai+400055&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ PWA INSTALL BANNER ============ -->
+<div class="pwa-install-banner" id="pwaInstallBanner" hidden>
+  <span class="pwa-install-icon" aria-hidden="true">⚡</span>
+  <span class="pwa-install-text">Install Shubh Rental for faster access — works like an app.</span>
+  <button type="button" class="btn btn-primary btn-sm" id="pwaInstallBtn">Install</button>
+  <button type="button" class="pwa-install-close" id="pwaDismissBtn" aria-label="Dismiss">×</button>
+</div>
+
+<!-- ============ COOKIE CONSENT ============ -->
+<div class="cookie-consent" id="cookieConsent" hidden>
+  <p>We use minimal local storage — just to remember your language and preferences. No ad-tracking cookies. <a href="privacy.html">Learn more</a></p>
+  <div class="cookie-consent-actions">
+    <button type="button" class="btn btn-ghost btn-sm" id="cookieDeclineBtn">Decline</button>
+    <button type="button" class="btn btn-primary btn-sm" id="cookieAcceptBtn">Accept</button>
+  </div>
+</div>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="logo-text">Shubh<span class="logo-accent">Rental</span></span>
+      <p>A Shubham Enterprises marketplace for verified electrical services across Mumbai.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Marketplace</h4>
+      <a href="#services">Services</a>
+      <a href="cctv-camera-installation.html">CCTV installation</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="blog.html">Blog</a>
+      <a href="#partner">Become a partner</a>
+    </div>
+    <div class="footer-col">
+      <h4>Areas we serve</h4>
+      <a href="electrician-in-santacruz.html">Santacruz</a>
+      <a href="electrician-in-kalina.html">Kalina</a>
+      <a href="electrician-in-kurla.html">Kurla</a>
+      <a href="electrician-in-bandra.html">Bandra</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <a href="tel:+919140968645">91409 68645</a>
+      <span>Santacruz East, Mumbai 400055</span>
+    </div>
+  </div>
+  <div class="footer-legal-row">
+    <div class="footer-legal">© <span id="year"></span> Shubham Enterprises. All rights reserved.</div>
+    <div class="footer-legal-links">
+      <a href="terms.html">Terms of Service</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ CUSTOMER LOGIN MODAL ============ -->
+<div class="modal-overlay" id="customerLoginModalOverlay">
+  <div class="modal card" role="dialog" aria-modal="true" aria-labelledby="customerLoginModalTitle">
+    <button class="modal-close" id="customerLoginModalClose" aria-label="Close">×</button>
+    <h3 id="customerLoginModalTitle">My account</h3>
+    <p class="form-hint">Demo access — use <code>customer@shubhrental.in</code> / <code>customer123</code> to preview your bookings.</p>
+    <form id="customerLoginForm">
+      <div class="field">
+        <label for="customerLoginEmail">Email or phone</label>
+        <input type="text" id="customerLoginEmail" required autocomplete="username">
+      </div>
+      <div class="field">
+        <label for="customerLoginPassword">Password</label>
+        <input type="password" id="customerLoginPassword" required autocomplete="current-password">
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Log in</button>
+      <p class="form-status" id="customerLoginStatus" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</div>
+
+<!-- ============ CUSTOMER DASHBOARD ============ -->
+<div class="dashboard-overlay" id="customerDashboardOverlay">
+  <div class="dashboard">
+    <div class="dashboard-topbar">
+      <span class="logo-text">Shubh<span class="logo-accent">Rental</span> <span class="dash-tag">My account</span></span>
+      <button class="btn btn-ghost" id="customerDashboardLogout" type="button">Log out</button>
+    </div>
+
+    <div class="dashboard-body">
+      <div class="dash-header">
+        <div>
+          <h2 id="customerDashName" tabindex="-1">Welcome back</h2>
+          <p class="section-sub">Your bookings, rewards, and referral code — all in one place.</p>
+        </div>
+      </div>
+
+      <div class="card dash-requests-card">
+        <h3>Loyalty progress</h3>
+        <div class="loyalty-progress">
+          <div class="loyalty-bar"><div class="loyalty-bar-fill" id="loyaltyBarFill"></div></div>
+          <span class="loyalty-progress-label" id="loyaltyProgressLabel">3 of 5 bookings — 2 more for a free safety inspection</span>
+        </div>
+      </div>
+
+      <div class="card dash-requests-card">
+        <h3>Refer &amp; earn</h3>
+        <p class="form-hint">Share your code — you and your friend each get ₹100 off.</p>
+        <div class="refer-code-row">
+          <span class="refer-code" id="dashReferCode">SR-FRIEND240</span>
+          <button type="button" class="btn-mini" id="dashCopyReferBtn">Copy</button>
+        </div>
+        <a class="btn btn-primary btn-sm" id="dashReferWhatsappBtn" target="_blank" rel="noopener" style="margin-top:12px;">Share on WhatsApp</a>
+      </div>
+
+      <div class="card dash-table-card">
+        <h3>My bookings</h3>
+        <table class="admin-table">
+          <thead>
+            <tr><th>Date</th><th>Service</th><th>Electrician</th><th>Amount</th><th>Status</th></tr>
+          </thead>
+          <tbody id="customerBookingsBody">
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ VENDOR LOGIN MODAL ============ -->
+<div class="modal-overlay" id="loginModalOverlay">
+  <div class="modal card" role="dialog" aria-modal="true" aria-labelledby="loginModalTitle">
+    <button class="modal-close" id="loginModalClose" aria-label="Close">×</button>
+    <h3 id="loginModalTitle">Vendor login</h3>
+    <p class="form-hint">Demo access — use <code>demo@shubhrental.in</code> / <code>demo1234</code> to preview the dashboard.</p>
+    <form id="vendorLoginForm">
+      <div class="field">
+        <label for="loginEmail">Email</label>
+        <input type="email" id="loginEmail" required autocomplete="username">
+      </div>
+      <div class="field">
+        <label for="loginPassword">Password</label>
+        <input type="password" id="loginPassword" required autocomplete="current-password">
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Log in</button>
+      <p class="form-status" id="loginStatus" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</div>
+
+<!-- ============ VENDOR DASHBOARD (password-protected view) ============ -->
+<div class="dashboard-overlay" id="dashboardOverlay">
+  <div class="dashboard">
+    <div class="dashboard-topbar">
+      <span class="logo-text">Shubh<span class="logo-accent">Rental</span> <span class="dash-tag">Partner console</span></span>
+      <button class="btn btn-ghost" id="dashboardLogout" type="button">Log out</button>
+    </div>
+
+    <div class="dashboard-body">
+      <div class="dash-header">
+        <div>
+          <h2 id="dashVendorName" tabindex="-1">Welcome back</h2>
+          <p class="section-sub">Here's where your work and payouts stand today.</p>
+        </div>
+        <div class="status-toggle-wrap">
+          <span>Available for jobs</span>
+          <button class="rocker-switch is-on" id="availabilityToggle" role="switch" aria-checked="true" aria-label="Toggle availability">
+            <span class="rocker-thumb"></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="card dash-profile-card">
+        <div class="profile-photo-block">
+          <label for="profilePhoto" class="profile-avatar" id="profileAvatarLabel">
+            <img id="profileAvatarImg" alt="" hidden>
+            <span class="profile-avatar-fallback" id="profileAvatarFallback">R</span>
+            <span class="profile-avatar-edit">Edit</span>
+            <input type="file" id="profilePhoto" accept="image/*" hidden>
+          </label>
+        </div>
+
+        <div class="profile-details">
+          <div class="profile-name-row">
+            <h3 id="profileName">Ramesh Patil</h3>
+            <span class="profile-rating"><span class="stars" aria-hidden="true">★★★★★</span> 4.8 <span class="profile-rating-count">(87 jobs)</span></span>
+          </div>
+
+          <div class="field">
+            <label for="profileBio">Bio, shown on your public profile</label>
+            <textarea id="profileBio" rows="2">8 years fixing residential wiring and short-circuit faults across Kalina and Vakola. RCCB and switchboard specialist.</textarea>
+          </div>
+
+          <div class="field">
+            <label>Skill badges</label>
+            <div class="skill-badge-picker" id="skillBadgePicker">
+              <button type="button" class="skill-badge is-selected" data-skill="Wiring &amp; rewiring">Wiring &amp; rewiring</button>
+              <button type="button" class="skill-badge is-selected" data-skill="Short circuit repair">Short circuit repair</button>
+              <button type="button" class="skill-badge" data-skill="Lighting installation">Lighting installation</button>
+              <button type="button" class="skill-badge" data-skill="Switchboard &amp; MCB">Switchboard &amp; MCB</button>
+              <button type="button" class="skill-badge" data-skill="Appliance wiring">Appliance wiring</button>
+            </div>
+          </div>
+
+          <button class="btn btn-ghost btn-sm" id="saveProfileBtn" type="button">Save profile</button>
+          <p class="form-status" id="profileSaveStatus" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="dash-stats">
+        <div class="dash-stat-card">
+          <span class="dash-stat-label">Total earnings</span>
+          <span class="dash-stat-value">₹1,24,600</span>
+          <span class="dash-stat-note">Lifetime, after commission</span>
+        </div>
+        <div class="dash-stat-card">
+          <span class="dash-stat-label">Pending payment</span>
+          <span class="dash-stat-value dash-stat-pending">₹6,200</span>
+          <span class="dash-stat-note">Clears next Friday payout</span>
+        </div>
+        <div class="dash-stat-card">
+          <span class="dash-stat-label">Jobs completed</span>
+          <span class="dash-stat-value">87</span>
+          <span class="dash-stat-note">4.8★ average rating</span>
+        </div>
+      </div>
+
+      <div class="card dash-requests-card" id="jobRequestsCard">
+        <h3>New job requests <span class="req-count-badge" id="reqCountBadge" hidden></span></h3>
+        <div id="jobRequestsList"><!-- populated by script.js --></div>
+      </div>
+
+      <div class="card dash-requests-card">
+        <h3>This month's leaderboard</h3>
+        <p class="form-hint">Ranked by completed jobs. Top 3 get a bonus badge shown on their public profile.</p>
+        <ol class="leaderboard-list">
+          <li class="leaderboard-item">
+            <span class="leaderboard-rank leaderboard-medal">🥇</span>
+            <span class="leaderboard-name">Faisal Shaikh</span>
+            <span class="leaderboard-stat">312 jobs · 4.9★</span>
+            <span class="leaderboard-area">Kurla</span>
+          </li>
+          <li class="leaderboard-item">
+            <span class="leaderboard-rank leaderboard-medal">🥈</span>
+            <span class="leaderboard-name">Vikram Nair</span>
+            <span class="leaderboard-stat">240 jobs · 4.7★</span>
+            <span class="leaderboard-area">Santacruz</span>
+          </li>
+          <li class="leaderboard-item">
+            <span class="leaderboard-rank leaderboard-medal">🥉</span>
+            <span class="leaderboard-name">Priya Kulkarni</span>
+            <span class="leaderboard-stat">198 jobs · 4.8★</span>
+            <span class="leaderboard-area">Bandra</span>
+          </li>
+          <li class="leaderboard-item is-you">
+            <span class="leaderboard-rank">4</span>
+            <span class="leaderboard-name">Ramesh Patil <span class="leaderboard-you-tag">You</span></span>
+            <span class="leaderboard-stat">87 jobs · 4.8★</span>
+            <span class="leaderboard-area">Kalina</span>
+          </li>
+          <li class="leaderboard-item">
+            <span class="leaderboard-rank">5</span>
+            <span class="leaderboard-name">Sana Ansari</span>
+            <span class="leaderboard-stat">76 jobs · 4.6★</span>
+            <span class="leaderboard-area">Vakola</span>
+          </li>
+        </ol>
+        <p class="leaderboard-note">13 more jobs to overtake #3 and earn a bonus badge this month.</p>
+      </div>
+
+      <div class="card dash-requests-card">
+        <h3>Refer an electrician, earn ₹500</h3>
+        <p class="form-hint">When someone you refer gets approved and completes their first job, you get ₹500 and they get a fast-tracked review.</p>
+        <div class="refer-code-row">
+          <span class="refer-code" id="vendorReferCode">SR-PATIL26</span>
+          <button type="button" class="btn-mini" id="vendorCopyReferBtn">Copy</button>
+        </div>
+        <a class="btn btn-primary btn-sm" id="vendorReferWhatsappBtn" target="_blank" rel="noopener" style="margin-top:12px;">Share on WhatsApp</a>
+      </div>
+
+      <div class="card dash-requests-card">
+        <h3>Job proof — before &amp; after photos</h3>
+        <p class="form-hint">Attach photos when you close a job. Customers see the after-shot on their invoice.</p>
+        <div class="proof-upload-row">
+          <div class="proof-upload-col">
+            <span class="proof-upload-label">Before</span>
+            <label for="proofBefore" class="upload-dropzone upload-dropzone-compact">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 16V4M12 4L7 9M12 4l5 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
+              <span>Upload photo</span>
+              <input type="file" id="proofBefore" accept="image/*" hidden>
+            </label>
+            <div class="upload-preview-grid" id="proofBeforePreview"></div>
+          </div>
+          <div class="proof-upload-col">
+            <span class="proof-upload-label">After</span>
+            <label for="proofAfter" class="upload-dropzone upload-dropzone-compact">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 16V4M12 4L7 9M12 4l5 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
+              <span>Upload photo</span>
+              <input type="file" id="proofAfter" accept="image/*" hidden>
+            </label>
+            <div class="upload-preview-grid" id="proofAfterPreview"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card dash-requests-card">
+        <h3>Training &amp; certification library</h3>
+        <p class="form-hint">Complete the core modules to unlock a "Certified Partner" badge on your public profile.</p>
+        <div class="training-list" id="trainingList">
+          <div class="training-item is-complete" data-module="rccb">
+            <span class="training-icon" aria-hidden="true">🎥</span>
+            <div class="training-info">
+              <span class="training-title">RCCB installation safety walkthrough</span>
+              <span class="training-meta">Video · 8 min</span>
+            </div>
+            <button type="button" class="btn-mini training-toggle">✓ Done</button>
+          </div>
+          <div class="training-item is-complete" data-module="quotes">
+            <span class="training-icon" aria-hidden="true">📄</span>
+            <div class="training-info">
+              <span class="training-title">Shubh Rental quote &amp; invoice standards</span>
+              <span class="training-meta">Guide · 5 min read</span>
+            </div>
+            <button type="button" class="btn-mini training-toggle">✓ Done</button>
+          </div>
+          <div class="training-item is-complete" data-module="comms">
+            <span class="training-icon" aria-hidden="true">📄</span>
+            <div class="training-info">
+              <span class="training-title">Customer communication playbook</span>
+              <span class="training-meta">Guide · 6 min read</span>
+            </div>
+            <button type="button" class="btn-mini training-toggle">✓ Done</button>
+          </div>
+          <div class="training-item" data-module="safety-cert">
+            <span class="training-icon" aria-hidden="true">🏅</span>
+            <div class="training-info">
+              <span class="training-title">Basic electrical safety certification</span>
+              <span class="training-meta">External · ITI-equivalent</span>
+            </div>
+            <button type="button" class="btn-mini training-toggle">Mark complete</button>
+          </div>
+          <div class="training-item" data-module="sos">
+            <span class="training-icon" aria-hidden="true">🎥</span>
+            <div class="training-info">
+              <span class="training-title">Handling emergency / SOS jobs</span>
+              <span class="training-meta">Video · 4 min</span>
+            </div>
+            <button type="button" class="btn-mini training-toggle">Mark complete</button>
+          </div>
+        </div>
+        <div class="training-progress">
+          <div class="loyalty-bar"><div class="loyalty-bar-fill" id="trainingBarFill"></div></div>
+          <span class="loyalty-progress-label" id="trainingProgressLabel">3 of 5 modules complete</span>
+        </div>
+      </div>
+
+      <div class="card dash-table-card">
+        <div class="chart-card-head">
+          <h3>Earnings</h3>
+          <div class="chart-toggle" id="earningsChartToggle">
+            <button type="button" class="chart-toggle-btn is-active" data-range="weekly">Weekly</button>
+            <button type="button" class="chart-toggle-btn" data-range="monthly">Monthly</button>
+          </div>
+        </div>
+        <div class="bar-chart" id="earningsChart"><!-- populated by script.js --></div>
+      </div>
+
+      <div class="card dash-table-card">
+        <h3>Work history</h3>
+        <table class="admin-table">
+          <thead>
+            <tr><th>Date</th><th>Service</th><th>Customer area</th><th>Amount</th><th>Status</th><th></th></tr>
+          </thead>
+          <tbody id="workHistoryBody">
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ IN-APP CHAT MODAL ============ -->
+<div class="modal-overlay" id="chatModalOverlay">
+  <div class="modal card chat-modal" role="dialog" aria-modal="true" aria-labelledby="chatModalTitle">
+    <button class="modal-close" id="chatModalClose" aria-label="Close">×</button>
+    <div class="chat-modal-head">
+      <h3 id="chatModalTitle">Customer chat</h3>
+      <button class="btn btn-ghost btn-sm" id="chatCallBtn" type="button">
+        <svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path d="M4 3h3l1.5 4L7 8.5a9 9 0 0 0 4.5 4.5L13 11.5l4 1.5v3a1.5 1.5 0 0 1-1.6 1.5A14 14 0 0 1 2.5 4.6 1.5 1.5 0 0 1 4 3Z" fill="currentColor"/></svg>
+        Call (masked number)
+      </button>
+    </div>
+    <p class="form-hint">Your real number stays private — calls connect through a Shubh Rental masked line.</p>
+    <div class="chat-thread" id="chatThread"><!-- populated by script.js --></div>
+    <form class="chat-input-row" id="chatForm">
+      <input type="text" id="chatInput" placeholder="Type a message…" autocomplete="off">
+      <button type="submit" class="btn btn-primary btn-sm">Send</button>
+    </form>
+  </div>
+</div>
+
+<!-- ============ CITY NOTIFY-ME MODAL (multi-city expansion) ============ -->
+<div class="modal-overlay" id="cityNotifyModalOverlay">
+  <div class="modal card" role="dialog" aria-modal="true" aria-labelledby="cityNotifyModalTitle">
+    <button class="modal-close" id="cityNotifyModalClose" aria-label="Close">×</button>
+    <h3 id="cityNotifyModalTitle">We're not in <span id="cityNotifyCityName">this city</span> yet</h3>
+    <p class="form-hint">Shubh Rental currently operates in Mumbai. Leave your number and we'll let you know the moment we launch in <span id="cityNotifyCityName2">your city</span>.</p>
+    <form id="cityNotifyForm">
+      <div class="field">
+        <label for="cityNotifyPhone">Phone number</label>
+        <input type="tel" id="cityNotifyPhone" required pattern="[0-9\s]{10,13}" placeholder="98765 43210">
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Notify me at launch</button>
+      <p class="form-status" id="cityNotifyStatus" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</div>
+
+<!-- ============ EMERGENCY SOS MODAL ============ -->
+<div class="modal-overlay" id="sosModalOverlay">
+  <div class="modal card sos-modal" role="dialog" aria-modal="true" aria-labelledby="sosModalTitle">
+    <button class="modal-close" id="sosModalClose" aria-label="Close">×</button>
+    <h3 id="sosModalTitle" data-i18n="sos.title">⚡ Emergency dispatch</h3>
+    <p class="form-hint" data-i18n="sos.hint">For sparking outlets, burning smells, or a live short circuit — this skips the queue and calls the nearest available partner immediately.</p>
+
+    <form id="sosForm">
+      <div class="field">
+        <label for="sosPhone" data-i18n="sos.phoneLabel">Your phone number</label>
+        <input type="tel" id="sosPhone" required pattern="[0-9\s]{10,13}" placeholder="98765 43210">
+      </div>
+      <div class="field">
+        <label for="sosArea" data-i18n="sos.areaLabel">Your area</label>
+        <input type="text" id="sosArea" required placeholder="e.g. Santacruz East">
+      </div>
+      <button type="submit" class="btn btn-sos btn-block" data-i18n="sos.submit">Dispatch nearest partner now</button>
+      <p class="form-status" id="sosFormStatus" role="status" aria-live="polite"></p>
+    </form>
+
+    <a class="sos-direct-call" href="tel:+919140968645" data-i18n="sos.directCall">Or call us directly: 91409 68645</a>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+<script src="analytics.js" defer></script>
+<script src="script.js" defer></script>
+</body>
+</html>
